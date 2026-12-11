@@ -1,4 +1,10 @@
 {
+  "brain-capture": {
+    "category": "knowledge",
+    "stability": "beta",
+    "tags": ["knowledge-base", "capture", "second-brain", "notes", "inbox"],
+    "compatibility": ["codex", "opencode"]
+  },
   "clean-dead-code": {
     "category": "code-review",
     "stability": "stable",
@@ -23,6 +29,24 @@
     "tags": ["jev", "codex", "model-routing", "agent"],
     "compatibility": ["codex"]
   },
+  "living-project-docs": {
+    "category": "documentation",
+    "stability": "beta",
+    "tags": ["docs", "sync", "maintenance", "git", "consistency"],
+    "compatibility": ["codex", "opencode"]
+  },
+  "remote-agent": {
+    "category": "remote",
+    "stability": "beta",
+    "tags": ["remote", "agent", "registry", "task-handoff", "recovery"],
+    "compatibility": ["codex", "opencode"]
+  },
+  "remote-session": {
+    "category": "remote",
+    "stability": "beta",
+    "tags": ["ssh", "remote", "session", "terminal", "task"],
+    "compatibility": ["codex", "opencode"]
+  },
   "research-docs": {
     "category": "research",
     "stability": "beta",
@@ -41,6 +65,12 @@
     "tags": ["research", "project-management", "workspace", "portfolio"],
     "compatibility": ["codex", "opencode"]
   },
+  "rl-training-task": {
+    "category": "research",
+    "stability": "beta",
+    "tags": ["rl", "training", "task-specification", "deeppwe", "reward", "audit"],
+    "compatibility": ["codex", "opencode"]
+  },
   "skill-creator": {
     "category": "tooling",
     "stability": "stable",
@@ -51,6 +81,12 @@
     "category": "testing",
     "stability": "stable",
     "tags": ["testing", "unit-test", "integration", "regression", "async"],
+    "compatibility": ["codex", "opencode"]
+  },
+  "verification": {
+    "category": "verification",
+    "stability": "beta",
+    "tags": ["verification", "build", "test", "lint", "quality-gate"],
     "compatibility": ["codex", "opencode"]
   }
 }

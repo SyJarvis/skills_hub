@@ -1,9 +1,9 @@
 # gitbook-docs
 
-**分类**: documentation
-**状态**: beta
-**兼容工具**: codex, opencode
-**标签**: gitbook, documentation, information-architecture, validation
+**分类**: documentation  
+**状态**: beta  
+**兼容工具**: codex, opencode  
+**标签**: gitbook, documentation, information-architecture, validation  
 
 ## 用途
 

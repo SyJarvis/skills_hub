@@ -1,0 +1,4 @@
+interface:
+  display_name: "远端 Agent 管理"
+  short_description: "登记和连接远端 Agent，复用指定会话，交接任务并核对执行回执"
+  default_prompt: "使用 $remote-agent 找到指定远端 Agent，核验会话后交接已授权任务并记录结果。"

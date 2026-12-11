@@ -1,9 +1,9 @@
 # jev-router
 
-**分类**: tooling
-**状态**: stable
-**兼容工具**: codex
-**标签**: jev, codex, model-routing, agent
+**分类**: tooling  
+**状态**: stable  
+**兼容工具**: codex  
+**标签**: jev, codex, model-routing, agent  
 
 ## 用途
 

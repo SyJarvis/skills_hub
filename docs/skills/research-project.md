@@ -1,9 +1,9 @@
 # research-project
 
-**分类**: research
-**状态**: beta
-**兼容工具**: codex, opencode
-**标签**: research, project-management, workspace, portfolio
+**分类**: research  
+**状态**: beta  
+**兼容工具**: codex, opencode  
+**标签**: research, project-management, workspace, portfolio  
 
 ## 用途
 

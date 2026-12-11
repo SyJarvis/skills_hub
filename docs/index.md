@@ -28,6 +28,20 @@
 | Skill | 状态 | 描述 |
 |-------|------|------|
 | [gitbook-docs](skills/gitbook-docs.md) | beta | Create, plan, migrate, or reorganize GitBook project docu... |
+| [living-project-docs](skills/living-project-docs.md) | beta | Keep project documentation synchronized with code, config... |
+
+### knowledge
+
+| Skill | 状态 | 描述 |
+|-------|------|------|
+| [brain-capture](skills/brain-capture.md) | beta | Capture documents, notes, and findings into the user's Se... |
+
+### remote
+
+| Skill | 状态 | 描述 |
+|-------|------|------|
+| [remote-agent](skills/remote-agent.md) | beta | 在本地登记和连接远端 Agent，按服务器名查询状态或交接任务时优先使用已登记且职责匹配的 Agent，无匹配时通... |
+| [remote-session](skills/remote-session.md) | beta | 在远程服务器或容器执行任务时，查找和记录远程资源，复用 SSH 终端会话执行命令、读取反馈并按任务状态清理连接。 |
 
 ### research
 
@@ -36,6 +50,7 @@
 | [research-docs](skills/research-docs.md) | beta | 创建、更新、整理和总结研究文档，包括设计说明、操作方法、问题调查、数据集说明、 文献笔记、工作记录和运行总结。适用... |
 | [research-experiment](skills/research-experiment.md) | beta | 组织并执行训练、评测、基准测试、消融、调试和重跑等研究或工程运行；记录命令、 配置、状态、日志和输出，并在产生有效... |
 | [research-project](skills/research-project.md) | beta | 管理包含多个研究项目的工作区：区分在研项目、参考仓库、参考代码、数据集、 工具、技能与非活跃材料；维护简洁的项目总... |
+| [rl-training-task](skills/rl-training-task.md) | beta | 将代表性软件 bug 修复或可验证行为变更封装为 RL 训练候选任务，保存基线、审计调用入口并验证 reward。... |
 
 ### testing
 
@@ -47,5 +62,11 @@
 
 | Skill | 状态 | 描述 |
 |-------|------|------|
-| [jev-router](skills/jev-router.md) | stable | Use Jev to choose a Codex worker model for a delegated development task, keep that model fixed, and adjust reasoning effort between execution turns through managed App Server sessions. Use when the user requests Jev routing or adaptive worker reasoning. |
+| [jev-router](skills/jev-router.md) | stable | Use Jev to choose a Codex worker model for a delegated de... |
 | [skill-creator](skills/skill-creator.md) | stable | Guide for creating effective skills. This skill should be... |
+
+### verification
+
+| Skill | 状态 | 描述 |
+|-------|------|------|
+| [verification](skills/verification.md) | beta | Verify code changes using the repository's actual build, ... |
