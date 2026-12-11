@@ -1,0 +1,10 @@
+docs_root: docs
+index: docs/index.md
+base_branch: main
+commit_strategy: auto
+normative_paths:
+  - docs/specs/**
+  - docs/decisions/**
+ignore_paths:
+  - vendor/**
+  - generated/**

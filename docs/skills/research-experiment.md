@@ -1,9 +1,9 @@
 # research-experiment
 
-**分类**: research
-**状态**: beta
-**兼容工具**: codex, opencode
-**标签**: research, experiment, runs, reproducibility
+**分类**: research  
+**状态**: beta  
+**兼容工具**: codex, opencode  
+**标签**: research, experiment, runs, reproducibility  
 
 ## 用途
 

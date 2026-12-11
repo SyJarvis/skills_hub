@@ -1,0 +1,4 @@
+interface:
+  display_name: "RL Training Tasks"
+  short_description: "把代表性软件行为变更封装为可复现、可判分的 DeepSWE 训练候选任务"
+  default_prompt: "使用 $rl-training-task 评估这次变更并按 DeepSWE 格式生成、验证训练候选任务。"

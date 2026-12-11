@@ -3,6 +3,24 @@
   "version": "0.1.0",
   "skills": [
     {
+      "name": "brain-capture",
+      "path": "skills/brain-capture",
+      "category": "knowledge",
+      "description": "Capture documents, notes, and findings into the user's SecondBrain knowledge base inbox when the user says to record, save, or file something, including 记录到知识库, 存到知识库, 记到知识库, 归档到知识库, or 收进知识库. Classifies by topic and writes one self-describing file to the inbox for a later curation agent to process. Does not compile wiki pages, edit indexes, or reorganize the existing vault.",
+      "compatibility": [
+        "codex",
+        "opencode"
+      ],
+      "stability": "beta",
+      "tags": [
+        "knowledge-base",
+        "capture",
+        "second-brain",
+        "notes",
+        "inbox"
+      ]
+    },
+    {
       "name": "clean-dead-code",
       "path": "skills/clean-dead-code",
       "category": "code-review",
@@ -69,6 +87,60 @@
       ]
     },
     {
+      "name": "living-project-docs",
+      "path": "skills/living-project-docs",
+      "category": "documentation",
+      "description": "Keep project documentation synchronized with code, configuration, tests, architecture, and Git history. Use this skill during implementation, refactors, bug fixes, releases, or documentation sync passes to detect documentation impact, update the smallest correct set of docs, validate consistency, and record the documentation evolution in Git without staging unrelated work.",
+      "compatibility": [
+        "codex",
+        "opencode"
+      ],
+      "stability": "beta",
+      "tags": [
+        "docs",
+        "sync",
+        "maintenance",
+        "git",
+        "consistency"
+      ]
+    },
+    {
+      "name": "remote-agent",
+      "path": "skills/remote-agent",
+      "category": "remote",
+      "description": "在本地登记和连接远端 Agent，按服务器名查询状态或交接任务时优先使用已登记且职责匹配的 Agent，无匹配时通过 remote-session 直连处理。用于服务器业务请求、Agent 注册、会话复用、任务回执核对及断线恢复；用户明确要求直连时优先遵从。",
+      "compatibility": [
+        "codex",
+        "opencode"
+      ],
+      "stability": "beta",
+      "tags": [
+        "remote",
+        "agent",
+        "registry",
+        "task-handoff",
+        "recovery"
+      ]
+    },
+    {
+      "name": "remote-session",
+      "path": "skills/remote-session",
+      "category": "remote",
+      "description": "在远程服务器或容器执行任务时，查找和记录远程资源，复用 SSH 终端会话执行命令、读取反馈并按任务状态清理连接。",
+      "compatibility": [
+        "codex",
+        "opencode"
+      ],
+      "stability": "beta",
+      "tags": [
+        "ssh",
+        "remote",
+        "session",
+        "terminal",
+        "task"
+      ]
+    },
+    {
       "name": "research-docs",
       "path": "skills/research-docs",
       "category": "research",
@@ -120,6 +192,25 @@
       ]
     },
     {
+      "name": "rl-training-task",
+      "path": "skills/rl-training-task",
+      "category": "research",
+      "description": "将代表性软件 bug 修复或可验证行为变更封装为 RL 训练候选任务，保存基线、审计调用入口并验证 reward。用于明确要求生成、评审训练任务或项目规则要求评估候选时；目前仅支持 DeepSWE 任务格式，不负责启动训练，也不为琐碎修改强制造题。",
+      "compatibility": [
+        "codex",
+        "opencode"
+      ],
+      "stability": "beta",
+      "tags": [
+        "rl",
+        "training",
+        "task-specification",
+        "deeppwe",
+        "reward",
+        "audit"
+      ]
+    },
+    {
       "name": "skill-creator",
       "path": "skills/skill-creator",
       "category": "tooling",
@@ -152,6 +243,24 @@
         "integration",
         "regression",
         "async"
+      ]
+    },
+    {
+      "name": "verification",
+      "path": "skills/verification",
+      "category": "verification",
+      "description": "Verify code changes using the repository's actual build, test, lint, evaluation, and benchmark workflows. Use after implementation and before claiming completion.",
+      "compatibility": [
+        "codex",
+        "opencode"
+      ],
+      "stability": "beta",
+      "tags": [
+        "verification",
+        "build",
+        "test",
+        "lint",
+        "quality-gate"
       ]
     }
   ]
